@@ -261,6 +261,72 @@ h1 + p{
 	text-align: center;
 }
 
+/* Membership Page Boxes */
+
+.membership-intro,
+.community-membership,
+.core-membership {
+	background-color: #30363b;
+	border: 2px solid turquoise;
+	border-radius: 15PX;
+	padding: 25px;
+	margin: 25px auto;
+	max-width: 850px;
+}
+
+/* Core Membership List */
+
+.core-membership ul {
+	text-align: left;
+	padding-left: 35px;
+	line-height: 1.8;
+}
+
+/* Facebook link and Icon */
+
+.facebook-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+	color: turquoise;
+}
+
+.facebook-icon {
+	width: 32px;
+	height: 32px;
+	max-width: 32px;
+	max-height: 32px;
+	background-color: #1877F2;
+	padding: 6px;
+	border-radius: 8px;
+}
+
+/* Core Membership Application Button */
+
+.core-apply-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: turquoise;
+    color: #202020;
+    padding: 14px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.core-apply-button:hover {
+    background-color: #ffffff;
+    box-shadow: 0 0 15px turquoise;
+    transform: translateY(-3px);
+}
+
+.apply-icon {
+    font-size: 24px;
+}
+
+
 /* Mobile phones only */
 @media screen and (max-width: 600px) {
 
